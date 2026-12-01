@@ -21,7 +21,7 @@
     "check": "npm run format:check && npm run lint && npm run typecheck && npm run test:coverage"
   },
   "dependencies": {
-    "@remotion/bundler": "4.0.545",
+    "@remotion/bundler": "4.0.547",
     "@remotion/renderer": "4.0.545",
     "react": "19.2.0",
     "react-dom": "19.2.0",
